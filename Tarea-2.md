@@ -37,3 +37,5 @@ Fig.3: Resultado encontrado y utilizado de la Fayalita
 
 ![Fig.4: Resultado encontrado y utilizado de la Forsterita ](https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/c09c299fdb7fbf953de375844dad1bdeae9565d9/Graficas/Tarea2/busquedaforste.png) 
 Fig.4: Resultado encontrado y utilizado de la Forsterita.
+
+Una vez encontrados los minerales que requerimos, abrimos nuestro programa PCW 
