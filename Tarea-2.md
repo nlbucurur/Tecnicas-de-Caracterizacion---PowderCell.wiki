@@ -83,7 +83,7 @@ Aquí notamos que sus picos de difracción difieren en la posición y a demás, 
 Fig.9: Índices de miller para el pico más alto de difracción de la fayalita.
 
 <p align="center">
-<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/forsteritaindices(2).png" alt="drawing"/>
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/forsteritaindices (2).png" alt="drawing"/>
 </p>
 Fig.10: Índices de miller para el pico más alto de difracción de la forsterita.
 
