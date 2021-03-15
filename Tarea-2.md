@@ -47,7 +47,7 @@ Fig.3: Resultado encontrado y utilizado de la Fayalita
 Fig.4: Resultado encontrado y utilizado de la Forsterita.
 
 
-Una vez encontrados los minerales que requerimos, debemos ejecutar el programa PowderCell para introducir los datos cristalográficos (para instalar PowderCell y mas información visite [PowderCell](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm)). Luego abrimos el PowderCell nos ubicamos en la ventana principal, y ejecutamos File -> New, allí se abrirá una nueva ventana que nos pide ingresar los datos cristalográficos (Fig.5 y Fig.6) de los minerales en cuestión, así pues, colocamos los datos requeridos, posteriormente saldrá la representación gráfica de la estructura. Cabe aclarar que el código requerido para la casilla **Space-Group** lo tomamos de la [tabla de grupos espaciales](http://www.ehu.eus/imacris/PIE05/web/TablaGE.htm) 
+Una vez encontrados los minerales que requerimos, debemos ejecutar el programa PowderCell para introducir los datos cristalográficos (para instalar PowderCell y mas información visite [PowderCell](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm)). Luego abrimos el PowderCell nos ubicamos en la ventana principal, y ejecutamos File -> New, allí se abrirá una nueva ventana que nos pide ingresar los datos cristalográficos (Fig.5 y Fig.6) de los minerales en cuestión, así pues, colocamos los datos requeridos, posteriormente saldrá la representación gráfica de la estructura. 
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/fayalita2.png" alt="drawing" width="800"/>
 </p>
@@ -57,12 +57,21 @@ Fig.5: Datos cristalográficos requeridos para la Fayalita.
 </p>
 Fig.6: Datos cristalográficos requeridos para la Forsterita.
 
-Si realizamos este procedimiento dos veces (una vez por cada mineral) y ejecutamos Windows -> Tile, obtendremos en la pantalla las imágenes de cada estructura, una al lado de la otra.
+Cabe aclarar que el código requerido para la casilla _**Space-Group**_ lo tomamos de la [tabla de grupos espaciales](http://www.ehu.eus/imacris/PIE05/web/TablaGE.htm) y nos ayudamos del [Ejemplo A](http://www.ehu.eus/imacris/PIE05/web/ejemplos/ejemA.htm) para saber cuál código es el más acertado.
+
+Ahora, si realizamos este procedimiento dos veces (una vez por cada mineral) y ejecutamos Windows -> Tile, obtendremos en la pantalla las imágenes de cada estructura, una al lado de la otra.
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/fayalitayforsterita.png" alt="drawing" width="800"/>
 </p>
 Fig.7: Estructura cristalina de la Forsterita (izquierda) y de la Fayalita (derecha).
 
-## ¿Qué diferencias existen entre sus difractogramas?
+Como lo podemos notar, ambos minerales tienen la misma estructura cristalina, es decir, son isomorfas. Esto se debe a que la posición de los átomos es similar, sin embargo, el radio ionico de los átomos Fe y Mg difieren.
 
-Como lo podemos notar, ambos minerales tienen la misma estructura cristalina, es decir, son isomorfas. Esto se debe a que la posición de los átomos es similar
+## ¿Qué diferencias existen entre sus difractogramas?
+Una vez hacemos esta observación nos remitimos a ver qué consecuencia profiere esta diferencia de radios ionicos. Para esto, visualizamos los respectivos difractogramas, por lo cual, ejecutamos Diffraction -> Diffraction ON, enseguida nos aparece la siguiente ventana
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/fyfdiag.png" alt="drawing"/>
+</p>
+Fig.7: Estructura cristalina de la Forsterita (izquierda) y de la Fayalita (derecha).
+  
