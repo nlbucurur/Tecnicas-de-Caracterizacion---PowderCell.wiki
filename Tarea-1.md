@@ -1,6 +1,6 @@
 <h2 style="text-align:center;">¿Qué datos necesitamos para generar un difractograma?</h2>
 
-Para esta tarea se propone estudiar tres minerales **Barita**, **Cuarzo** y **sal**, para este fin, se usará la base de datos de [AMCSD](http://rruff.geo.arizona.edu/AMS/amcsd.php), iniciamos buscando el mineral **Barita**, para esto, escribimos su nombre en ingles en la sección de **Mineral**.
+Para esta tarea se propone estudiar tres minerales **Barita**, **Cuarzo** y **sal**, para este fin, se usará la base de datos de [AMCSD](http://rruff.geo.arizona.edu/AMS/amcsd.php), iniciamos buscando el mineral **Barita**, para esto, escribimos su nombre en ingles en la sección de **Mineral**. En este caso, **Barita**
 
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/1BusquedaBaseDeDatos.png" alt="drawing" width="600"/>
@@ -15,7 +15,7 @@ La busqueda da como resultado un total de 5 entradas, cada uno de ellos es el re
 Para guardar la información en el computador, hacemos _click derecho sobre el nombre del mineral -> Guardar enlace como -> Teclear el nombre que queremos (en nuestro caso barita.amc) y luego seleccionar la carpeta en donde queremos guardarlo_. Al abrir el archivo **barita.amc** no aparece lo siguiente
 
 <p align="center">
-<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/3ResultadosGuardados.png" alt="drawing" width="500"/>
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/3ResultadosGuardados.png" alt="drawing" width="300"/>
 </p>
 
 La información cristalográfica que hay que suministrar en PowderCell es:
@@ -32,7 +32,7 @@ La información cristalográfica que hay que suministrar en PowderCell es:
 
 Este mismo proceso se realiza para el cuarzo y la sal. Los cuales tienen los siguientes resultados.
 
-### Para el cuarzo
+### Cuarzo
 1. **Parámetros de celda elemental** 4.916 4.916 5.4054
 2. **Grupo espacial de simetría:** P3_221 (154) en la [Tabla de Grupos Espaciales](http://www.ehu.eus/imacris/PIE05/web/TablaGE.htm)
 3. **Coordenadas (x, y, z) de los átomos**
@@ -40,7 +40,7 @@ Este mismo proceso se realiza para el cuarzo y la sal. Los cuales tienen los sig
 > 2. O    .4135 .2669 .1191
 3. **Factores de ocupación** de los átomos en su posición:  el modelo estructural de la Barita que estamos utilizando no especifica factores de ocupación, por lo que se asume que su valor es de 1.0 (100%).
 
-### Para la sal
+### Sal
 
 La busqueda es un poco diferente en este caso, ya que si escribimos "salt" en el cajon de "mineral" en [AMCSD](http://rruff.geo.arizona.edu/AMS/amcsd.php) aparecen resultados de minerales que no son la sal, por lo que se debe buscar en el cajon de "Chemistry Search" dando clik en este y escogiendo los elementos **Na** y **Cl** en la tabla periodica que aparece. Se excluyen los demas elementos en el boton **Exclude Others" debajo de la tabla periodica y luego en "Search Selected Elements". Aparecerá, entonces, lleno el cajon de "Chemistry Search" con _(Na,Cl) -_
 
@@ -59,6 +59,7 @@ Al dar click en "Search, tendremos como resultado, 30 entradas con el nombre **H
 
 ## ¿Cómo podemos generar el difractograma de rayos X?
 
+### Barita
 Una vez tengamos los datos guardados, debemos ejecutar el programa PwderCell para introducir los datos cristalográficos. (para instalar PowderCell y mas información visite [PowderCell](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm))
 
 En la ventana principal, ejecutamos _File -> New_ y ponemos los datos requeridos de la Barita, posteriormente saldrá la **representación gráfica de la estructura**.
@@ -80,5 +81,101 @@ Si volviesemos a ver los datos _Structure -> Edit Initial Data_ podemos observar
 Una vez generada la representación gráfica de la estructura cristalina, ya podemos **simular el difractograma de rayos x** de la Barita, pinchando en el ícono [11](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm). El resultado es el siguiente
 
 <p align="center">
-<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/8BaritaDifractograma.png" alt="drawing" width="800"/>
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/8BaritaDifractograma.png" alt="drawing" width="700"/>
+</p>
+
+Podemos obtener información sobre las variables utilizadas en la simulación del experimento de difracción haciendo click sobre el ícono [12](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm) o en _Diffraction -> Experiment_ se abrirá una ventana en la que aparecen los siguientes campos.
+
+1. *Tipo de radiación utilizada*
+> 1. Fuente de radiación: X-ray
+> 2. Longitud de onda de radiación: para rayos X (tubos de rayos X con anticátodo de Cu)
+> 3. Radiación de rayos X monocromática o con doblete (Ka1/Ka2) y su relación de intensidades.
+2. **Geometría del experimento**
+3. **Intervalo angular** en 2θ que se debe simular
+4. **Intensidad del fondo continuo** del difractograma
+
+Es en esta ventada donde podemos estudiar cómo influye cada uno de estos parámetros en el difractograma, variando sus valores y repitiendo la simulación tantas veces como deseemos.
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/9VariablesDifractograma.png" alt="drawing" width="400"/>
+</p>
+
+En la misma ventana, seleccionando la pestaña HKL-list obtenemos los datos de los **maximos de difracción** presentes en el difractograma simulado:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/10HKLlist.png" alt="drawing" width="400"/>
+</p>
+
+1. **Índices de Miller** (HKL).
+2. **Ángulo de Bragg** medido en grados (2/deg). Corresponde al eje horizontal del difractograma.
+3. **Espaciado reticular** medido en Å (d/Å): calculado mediante la Ley de Bragg.
+4. **Intensidad relativa** (I/rel): calculada en % con respecto al máximo más intenso del difractograma.
+5. **Módulo del Factor de estructura** (|F(hkl)|) asociado al máximo de difracción de índices de Miller (hkl).
+6. **Multiplicidad** del máximo (MU): calculado considerando el número de familias de planos reticulares que poséen el mismo espaciado reticular y que contribuyen a la intensidad de ese máximo.
+7.**Anchura a media altura** (FWHM) de cada máximo de difracción.
+
+El mismo proceso aplica para el Cuarzo y la sal
+
+### Cuarzo 
+
+Los datos ingresados y completados por PowderCell son:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/11CuarzoDatosPowderCell.png" alt="drawing" width="400"/>
+</p>
+
+La estructura que representa este mineral es:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/12CuarzoEstructuraPowderCell.png" alt="drawing" width="400"/>
+</p>
+
+Su difractograma es:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/13CuarzoDifractograma.png" alt="drawing" width="700"/>
+</p>
+
+Podemos obtener información sobre las variables utilizadas en la simulación del experimento de difracción haciendo click sobre el ícono [12](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm) o en _Diffraction -> Experiment_ se abrirá una ventana en la que aparecen los siguientes campos.
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/14CuarzoVariablesDifractograma.png" alt="drawing" width="400"/>
+</p>
+
+En la misma ventana, seleccionando la pestaña HKL-list obtenemos los datos de los **maximos de difracción** presentes en el difractograma simulado:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/15CuarzoHKL-list.png" alt="drawing" width="400"/>
+</p>
+
+### Sal
+
+Los datos ingresados y completados por PowderCell son:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/16SalDatosPowderCell.png" alt="drawing" width="400"/>
+</p>
+
+La estructura que representa este mineral es:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/17SalEstructuraPowderCell.png" alt="drawing" width="400"/>
+</p>
+
+Su difractograma es:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/18SalDifractograma.png" alt="drawing" width="700"/>
+</p>
+
+Podemos obtener información sobre las variables utilizadas en la simulación del experimento de difracción haciendo click sobre el ícono [12](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm) o en _Diffraction -> Experiment_ se abrirá una ventana en la que aparecen los siguientes campos.
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/19SalVariablesDifractograma.png" alt="drawing" width="400"/>
+</p>
+
+En la misma ventana, seleccionando la pestaña HKL-list obtenemos los datos de los **maximos de difracción** presentes en el difractograma simulado:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/20SalHKL-list.png" alt="drawing" width="400"/>
 </p>
