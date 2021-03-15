@@ -179,3 +179,13 @@ En la misma ventana, seleccionando la pestaña HKL-list obtenemos los datos de l
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/20SalHKL-list.png" alt="drawing" width="400"/>
 </p>
+
+## ¿Qué se pudo observar?
+
+Si abrimos los archivos de los tres minerales al mismo tiempo [barita](https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Archivos/Tarea%201/BARITA.cel), [cuarzo](https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Archivos/Tarea%201/CUARZO.cel) y [sal](https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Archivos/Tarea%201/SAL.cel) , podemos comparar directamente los difractogramas, obteniendo lo siguiente:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea1/21Comparacion.png" alt="drawing" width="700"/>
+</p>
+
+En el difractograma de comparación podemos observar que hay muchos menos picos de intensidad en el mineral de la sal, mientras que hay mayor cantidad en la barita, probablemente por el grupo estructural complejo que tiene la barita. Se observa, además, que los picos mas altos corresponden a la barita, mientras que los picos más bajos se encuentran en el cuarzo. 
