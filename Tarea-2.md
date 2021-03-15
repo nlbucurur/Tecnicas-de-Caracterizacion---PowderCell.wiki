@@ -75,6 +75,7 @@ Una vez hacemos esta observación nos remitimos a ver qué consecuencia profiere
 </p>
 Fig.8: Difractograma de la Forsterita (azul) y de la Fayalita (rojo).
 
+
 Aquí notamos que sus picos de difracción difieren en la posición y a demás, pese a ser estructuras isomorfas, también difieren en los índices de Miller de su respectivo pico más alto.
 
 <p align="center">
@@ -87,6 +88,7 @@ Fig.9: Índices de miller para el pico más alto de difracción de la fayalita.
 </p>
 Fig.10: Índices de miller para el pico más alto de difracción de la forsterita.
 
-Para ver los índices de miller de cada pico ejecutamos Diffraction -> HKL - list. Para tomar un punto de referencia buscamos en la columna de intensidad relativa, I/rel, la casilla que contenga el número 100; para cada mineral. Nos daremos cuenta que los índices de miller son diferentes.
+
+Para ver los índices de miller de cada pico ejecutamos Diffraction -> HKL - list. Para tomar un punto de referencia, buscamos en la columna de intensidad relativa, I/rel, la casilla que contenga el número 100; para cada mineral. Nos daremos cuenta que los índices de miller son diferentes.
 
 
