@@ -47,7 +47,7 @@ Fig.3: Resultado encontrado y utilizado de la Fayalita
 Fig.4: Resultado encontrado y utilizado de la Forsterita.
 
 
-Una vez encontrados los minerales que requerimos, debemos ejecutar el programa PowderCell para introducir los datos cristalográficos (para instalar PowderCell y mas información visite [PowderCell](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm)). Luego abrimos el PowderCell nos ubicamos en la ventana principal, y ejecutamos File -> New, allí se abrirá una nueva ventana que nos pide ingresar los datos cristalográficos (Fig.5 y Fig.6) de los minerales en cuestión, así pues, colocamos los datos requeridos, posteriormente saldrá la representación gráfica de la estructura. 
+Una vez encontrados los minerales que requerimos, debemos ejecutar el programa PowderCell para introducir los datos cristalográficos (para instalar PowderCell y mas información visite [PowderCell](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm)). Después de abrir PowderCell nos ubicamos en la ventana principal, y ejecutamos File -> New, allí se abrirá una nueva ventana que nos pide ingresar los datos cristalográficos (Fig.5 y Fig.6) de los minerales en cuestión, así pues, colocamos los datos requeridos, posteriormente saldrá la representación gráfica de la estructura. 
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/fayalita2.png" alt="drawing" width="800"/>
 </p>
