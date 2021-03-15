@@ -68,10 +68,25 @@ Fig.7: Estructura cristalina de la Forsterita (izquierda) y de la Fayalita (dere
 Como lo podemos notar, ambos minerales tienen la misma estructura cristalina, es decir, son isomorfas. Esto se debe a que la posición de los átomos es similar, sin embargo, el radio ionico de los átomos Fe y Mg difieren.
 
 ## ¿Qué diferencias existen entre sus difractogramas?
-Una vez hacemos esta observación nos remitimos a ver qué consecuencia profiere esta diferencia de radios ionicos. Para esto, visualizamos los respectivos difractogramas, por lo cual, ejecutamos Diffraction -> Diffraction ON, enseguida nos aparece la siguiente ventana
+Una vez hacemos esta observación nos remitimos a ver qué consecuencia profiere esta diferencia de radios ionicos. Para esto, visualizamos los respectivos difractogramas, por lo cual, ejecutamos Diffraction -> Diffraction ON, enseguida nos aparece la siguiente ventana:
 
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/fyfdiag.png" alt="drawing"/>
 </p>
-Fig.7: Estructura cristalina de la Forsterita (izquierda) y de la Fayalita (derecha).
-  
+Fig.8: Difractograma de la Forsterita (azul) y de la Fayalita (rojo).
+
+Aquí notamos que sus picos de difracción difieren en la posición y a demás, pese a ser estructuras isomorfas, también difieren en los índices de Miller de su respectivo pico más alto.
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/fayalitaindices.png" alt="drawing"/>
+</p>
+Fig.9: Índices de miller para el pico más alto de difracción de la fayalita.
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/forsteritaindices.png" alt="drawing"/>
+</p>
+Fig.10: Índices de miller para el pico más alto de difracción de la forsterita.
+
+Para ver los índices de miller de cada pico ejecutamos Diffraction -> HKL - list. Para tomar un punto de referencia buscamos en la columna de intensidad relativa, I/rel, la casilla que contenga el número 100; para cada mineral. Nos daremos cuenta que los índices de miller son diferentes.
+
+
