@@ -46,7 +46,7 @@ Una vez encontrados los minerales que requerimos, debemos ejecutar el programa P
 </p>
 Fig.4: Datos cristalográficos requeridos para la Cerusita.
 
-De esta manera, obtenemos la estructura cristalina de la cerusita. Cabe aclarar que el código requerido para la casilla _**Space-Group**_ lo tomamos de la [tabla de grupos espaciales](http://www.ehu.eus/imacris/PIE05/web/TablaGE.htm) y es el más cercano posible al grupo espacial, en este caso es 26.
+De esta manera, obtenemos la estructura cristalina de la cerusita. Cabe aclarar que el código requerido para la casilla _**Space-Group**_ lo tomamos de la [tabla de grupos espaciales](http://www.ehu.eus/imacris/PIE05/web/TablaGE.htm) y es el más cercano posible al grupo espacial, en este caso es 146.
 
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/ankeritaestruct.png" alt="drawing" width="800"/>
