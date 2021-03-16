@@ -41,8 +41,10 @@ Los resultados de la búsqueda que utilizaremos son los mostrados a continuació
 </p>
 Fig.3: Resultado encontrado y utilizado de la Cerusita.
 
-Una vez encontrados los minerales que requerimos, debemos ejecutar el programa PowderCell para introducir los datos cristalográficos (para instalar PowderCell y mas información visite [PowderCell](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm)). Después de abrir PowderCell nos ubicamos en la ventana principal, y ejecutamos File -> New, allí se abrirá una nueva ventana que nos pide ingresar los datos cristalográficos (Fig.5) de los minerales en cuestión, así pues, colocamos los datos requeridos, posteriormente saldrá la representación gráfica de la estructura. 
+Una vez encontrados los minerales que requerimos, debemos ejecutar el programa PowderCell para introducir los datos cristalográficos (para instalar PowderCell y mas información visite [PowderCell](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm)). Después de abrir PowderCell nos ubicamos en la ventana principal, y ejecutamos File -> New, allí se abrirá una nueva ventana que nos pide ingresar los datos cristalográficos (Fig.4) de los minerales en cuestión, así pues, colocamos los datos requeridos, posteriormente saldrá la representación gráfica de la estructura. 
 <p align="center">
-<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/cerusitadatos.png" alt="drawing" width="800"/>
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitadatos.png" alt="drawing" width="800"/>
 </p>
-Fig.5: Datos cristalográficos requeridos para la Cerusita.
+Fig.4: Datos cristalográficos requeridos para la Cerusita.
+
+De esta manera, obtenemos la estructura cristalina de la cerusita. Cabe aclarar que el código requerido para la casilla _**Space-Group**_ lo tomamos de la [tabla de grupos espaciales](http://www.ehu.eus/imacris/PIE05/web/TablaGE.htm) más cercano posible al grupo espacial, en este caso es 26.
