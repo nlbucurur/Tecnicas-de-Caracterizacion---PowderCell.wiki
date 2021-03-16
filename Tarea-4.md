@@ -68,7 +68,7 @@ Como observamos en la Fig.6, el difractograma mostrado es, por defecto, debido a
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitaCuindices.png" alt="drawing" width="800"/>
 </p>
-Fig.7: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
+Fig.7: Ángulos de difracción e índices de Miller para la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
 
 ## difractograma de rayos X de la Cerusita con un anticátodo de Molibdeno
 
@@ -84,4 +84,4 @@ Para poder analizarlo es necesario conocer los ángulos e índices de Miller de 
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitaMoindices.png" alt="drawing" width="800"/>
 </p>
-Fig.7: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Mo.
+Fig.9: Ángulos de difracción e índices de Miller para la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
