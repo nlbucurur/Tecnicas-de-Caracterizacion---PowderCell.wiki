@@ -69,7 +69,7 @@ Los respectivos ángulos e índices de Miller de los picos de difracción los en
 </p>
 Fig.7: Ángulos de difracción e índices de Miller para la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
 
-## difractograma de rayos X de la Calcita
+## Difractograma de rayos X de la Calcita
 Ahora hacemos el mismo procedimiento para la calcita, con lo cual obtenemos los siguientes datos:
 
 ## Calcita
