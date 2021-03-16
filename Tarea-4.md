@@ -78,3 +78,10 @@ Puesto que nuestro interés se centra en los cambios en el diagrama de difracci�
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitaMo.png" alt="drawing" width="800"/>
 </p>
 Fig.8: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Mo.
+
+Para poder analizarlo es necesario conocer los ángulos e índices de Miller de los picos de difracción, por lo cual, ejecutamos  Diffraction -> HKL - list. En seguida obtendremos la siguiente ventana:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitaMoindices.png" alt="drawing" width="800"/>
+</p>
+Fig.7: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Mo.
