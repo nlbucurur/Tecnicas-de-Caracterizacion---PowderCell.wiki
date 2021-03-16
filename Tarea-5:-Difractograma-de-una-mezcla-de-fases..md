@@ -28,4 +28,5 @@ Sin embargo, en este caso, se tiene un material con la misma proporcion de cuarz
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea5/05DifractogramasUnidos.png" alt="drawing" width="700"/>
 </p>
 
-En este caso, la única forma de saber que picos pertenecen a los minerales 
+En este caso, la única forma de saber que picos pertenecen a los minerales es sabiendo la proporcion de ambos minerales, ya que con este dato, se pueden usar las bases de datos de difractrogramas para cada mineral por individual y así se pueden encontrar qué picos pertenencen a cada uno sabiendo que el hallado es la suma de ambos difractogramas, y, se podrían asociar estos picos que se encuentran a la estructutra de mineral que tenga comportamiento similar.
+Si no tuviesemos los datos de la proporcion de ambs minerales en el materíal, es mucho más díficil distinguir entre los picos de intensidad.
