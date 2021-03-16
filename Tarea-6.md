@@ -52,3 +52,19 @@ De esta manera, obtenemos la estructura cristalina de la cerusita. Cabe aclarar 
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/ankeritaestruct.png" alt="drawing" width="800"/>
 </p>
 Fig.5: Estructura cristalina de la Cerusita.
+
+## difractograma de rayos X de la Ankerita 
+
+Ahora, nos enfocamos a visualizar el diagrama de difracción de este mineral. Para esto ejecutamos Diffraction -> Diffraction ON
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/ankeritadiagra.png" alt="drawing" width="800"/>
+</p>
+Fig.6: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
+
+Los respectivos ángulos e índices de Miller de los picos de difracción los encontramos al ejecutar Diffraction -> HKL - list. En seguida obtendremos la siguiente ventana:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/ankeritaindices.png" alt="drawing" width="800"/>
+</p>
+Fig.7: Ángulos de difracción e índices de Miller para la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
