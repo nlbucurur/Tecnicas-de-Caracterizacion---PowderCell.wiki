@@ -54,7 +54,7 @@ De esta manera, obtenemos la estructura cristalina de la cerusita. Cabe aclarar 
 </p>
 Fig.5: Estructura cristalina de la Cerusita.
 
-## difractograma de rayos X de la Cerusita con un anticátodo de cobre 
+## difractograma de rayos X de la Cerusita con un anticátodo de Cobre 
 
 Ahora, nos enfocamos a visualizar el diagrama de difracción de este mineral debida a un haz de rayos X con longitud de onda dada por un anticátodo de Cu. Para esto ejecutamos Diffraction -> Diffraction ON, y después ejecutamos Diffraction -> Experiment, enseguida nos aparece la siguiente ventana:
 
@@ -68,5 +68,13 @@ Como observamos en la Fig.6, el difractograma mostrado es, por defecto, debido a
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitaCuindices.png" alt="drawing" width="800"/>
 </p>
-Fig.6: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
+Fig.7: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
 
+## difractograma de rayos X de la Cerusita con un anticátodo de Molibdeno
+
+Puesto que nuestro interés se centra en los cambios en el diagrama de difracción debido a un haz de rayos X con diferentes longitudes de onda, estudiaremos el caso de una longitud de onda debida a un anticátodo de Molibdeno. Para esto ejecutamos Diffraction -> Experiment y cambiamos la opción de Cu, en el recuadro de _radiation_, por Mo. Veremos cómo cambia el patrón de difracción de la Cerusita, la imágen se muestra a continuación:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitaMo.png" alt="drawing" width="800"/>
+</p>
+Fig.8: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Mo.
