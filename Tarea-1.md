@@ -1,3 +1,12 @@
+## Barita, Cuarzo y Sal
+
+La Barita es un mineral de la clase de los sulfatos. Es la principal mena del bario, hace parte del mismo grupo de la angelsita, estudiada en el [ejemplo A](http://www.ehu.eus/imacris/PIE05/web/AMCSD.htm) de la documentación. Esta cristaliza en clase piramidal del sistema rómbico. Esta tiene diferentes usos en la industria, como en los barros de perforación de pozos, producción de agua oxigenada, fabricación de pigmentos blancos, en pinturas, en la industria de caucho, vidrio, frenos y recubrimiento en las salas de rayos X.
+
+El cuarzo, un mineral compuesto de silice, despues del feldespato, es el mineral as común de la corteza terrestre, tiene una dureza de grado 7 en escala de Mohs, de manera que puede rayar vidrio y algunos metales. Hay dos formas de cuarzo segun su estructra, el _bajo cuarzo_ tiene estructura trigonal y puede exitir hasta temperaturas de 573°C, mas alla de esta temperatura, se convierte en _alto cuarzo_ que tiene una estructura hexagonal. El cuarzo tiene propiedades piezoeléctricas cuando se aplica presión o tensión, ademas tiene propiedades piroeléctricas.
+
+El otro mineral que estudiaremos hoy es la Halita o sal, que es un mineral sedimentario, el cual se puede formar por evaporación de agua salada. Esta se utiliza sobretodo en alimentación de animales domésticos y ganado, tambien para la fabricación de cloro, sosa y lejía, entre otros. También se usa como anticongelante en las carreteras de invierno y permite conservar alimentos cuando no hay refrigerador.
+
+
 <h2 style="text-align:center;">¿Qué datos necesitamos para generar un difractograma?</h2>
 
 Para esta tarea se propone estudiar tres minerales **Barita**, **Cuarzo** y **sal**, para este fin, se usará la base de datos de [AMCSD](http://rruff.geo.arizona.edu/AMS/amcsd.php), iniciamos buscando el mineral **Barita**, para esto, escribimos su nombre en ingles en la sección de **Mineral**. En este caso, **Barita**
