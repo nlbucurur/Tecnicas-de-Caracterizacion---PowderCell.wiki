@@ -26,4 +26,4 @@ distintas funciones. En la parte derecha de esta página principal podrá
 encontrar las secciones correspondientes a las tareas, bastará con dar click en
 la que se desee observar para visualizar lo que se desarrolló en esa tarea.
 
-Por Lorena Bucurú Rodríguez (nlbucurur@unal.edu.co) y Sebastian Camilo Calderon Acero (sccalderona@unal.edu.co)
+Por **Lorena Bucurú Rodríguez** (nlbucurur@unal.edu.co) y **Sebastian Camilo Calderon Acero** (sccalderona@unal.edu.co)
