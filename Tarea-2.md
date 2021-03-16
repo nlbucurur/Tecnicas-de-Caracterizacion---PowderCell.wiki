@@ -37,7 +37,7 @@ Fig.2: Ventana emergente con la tabla periódica para buscar el mineral de inter
 Los resultados de la búsqueda que utilizaremos son los mostrados a continuación:
 
 <p align="center">
-<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/busquedacerusita.png" alt="drawing" width="800"/>
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea2/busquedafaya.png" alt="drawing" width="800"/>
 </p>
 Fig.3: Resultado encontrado y utilizado de la Fayalita
 
