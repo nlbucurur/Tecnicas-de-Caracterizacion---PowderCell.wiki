@@ -1,3 +1,13 @@
+## Andalucita, Sillimanita y Cianita
+
+Este grupo de tres minerales forma los tres silicatos de aluminio polimorficos, los tres comparten estructuras de cadenas de ocraedros.
+
+La cianita es triclínica con todos los _Al_ en coordinacion octaedrica. La sillimanita es un polimorfo ortorrombico donde el _Al_ octaedrico aparece en cadenas octaédricas mientras que las cadenas tetraédricas contiguas constan de tetaedros alternantes de Al O_4 y SiO4. La andalucita, también es otrorrombica, la mitad del _Al_ se distribuye en cadenas octaedricas y la otra mitad se presenta coo poliedros de coordinación 5 ligados por tetaesdros de Si O_4
+
+La silimantita tiende a formarse en zonas metamorficas de alta tempertarura (>500°C), la andalucita es propia de aureolas  de metamorfismo de contacto y la cianita es propia de zonas de intensa presión.
+
+La andalucita se emplea como refractario alumínico y en bujías de encendido. Las variedades verdes transparentes son usadas como gemas. La sillimantita se emplea para endurecer a los productos cerámicos y es un material refractario aluminoso. La cianita es la mena secundaria de aluminio, se usa para la fabricación de bujías de encendido y refractarios alumínicos o como endurecedor cerámico. Los cristales transparentes se pueden emplear como gemas.
+
 ## ¿Qué datos necesitamos para generar difractogramas?
 
 Esta tarea propone generar diagramas de difracción de rayos X simulados de los minerales **Andalucita**, **Sillimanita** y **Cianita**, comparar sus difractogramas y ver la relación entre sus fases. Por lo que, lo que primero debemos hacer, es buscar en las bases de datos [AMCSD](http://rruff.geo.arizona.edu/AMS/amcsd.php)
@@ -64,4 +74,4 @@ La simulación del difractograma de comparación entre las fases de los minerale
 
 ## ¿Qué podemos observar?
 
-La composición quimica de los tres minerales es similiar, todos tienen Aliminio (Al), Silicio (Si) y Oxigeno (O), juntas forman los tres silicatos de aluminio polimorfícos
+La composición quimica de los tres minerales es similiar, todos tienen Aliminio (Al), Silicio (Si) y Oxigeno (O), sin embargo, los picos de intensidad en la sillimantit son mucho mas altos que los demás, mientras que los picos mas bajos, se encuentran en la cianita.
