@@ -68,3 +68,40 @@ Los respectivos ángulos e índices de Miller de los picos de difracción los en
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/ankeritaindices.png" alt="drawing" width="800"/>
 </p>
 Fig.7: Ángulos de difracción e índices de Miller para la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
+
+## difractograma de rayos X de la Calcita
+Ahora hacemos el mismo procedimiento para la calcita, con lo cual obtenemos los siguientes datos:
+
+## Calcita
+La calcita es un mineral formado por carbonato cálcico (CaCO3), de la clase 05 de la clasificación de Strunz, los llamados minerales carbonatos y nitratos. A veces, se usa como sinónimo caliza, aunque es incorrecto pues esta última es una roca, no un mineral. Su nombre viene del latín calx, que significa cal viva. Es el mineral más estable que existe de carbonato de calcio, frente a los otros dos polimorfos con la misma fórmula química aunque distinta estructura cristalina: el aragonito y la vaterita, más inestables y solubles.
+
+La calcita es muy común y tiene una amplia distribución por todo el planeta, se calcula que aproximadamente el 4 % en peso de la corteza terrestre es de calcita.
+
+Presenta una variedad enorme de formas y colores. Se caracteriza por su relativamente baja dureza (3 en la escala de Mohs) y por su elevada reactividad incluso con ácidos débiles, tales como el vinagre, además de la mencionada prominente división en muchas variedades —se han descrito cientos— según las impurezas de iones metálicos que puede llevar.
+
+* **Fórmula química**: CaCO3
+* **Sistema cristalino**: Hexagonal romboédrico
+* **Color**: Incoloro (con irisaciones en los planos de exfoliación).
+* **Grupo espacial**: R3c
+
+Muy explotado en canteras de las que se extrae en gran cantidad para una amplia variedad de usos, desde utilización para fabricar cementos y morteros, tal como piedras de construcción de caliza y mármol, rocalla y grava también para la construcción, abonos agrícolas para tierras demasiado ácidas, o incluso la calcita transparente para la industria óptica como prismas polarizadores de microscopios. La caliza fundida se usa también en la industria metalúrgica del acero y en la fabricación de vidrio.
+
+Una vez encontrada esta información pasamos a buscarla en la base de datos y a procesar los datos en nuestro PowderCell.
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/calcitadatos.png" alt="drawing" width="800"/>
+</p>
+Fig.8: Datos utilizados de la calcita.
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/calsitaestruct.png" alt="drawing" width="800"/>
+</p>
+Fig.9: Estructura cristalina de la calcita.
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/calcitadiagra.png" alt="drawing" width="800"/>
+</p>
+Fig.10: Datos utilizados de la calcita.
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/calcitaindices.png" alt="drawing" width="800"/>
+</p>
+Fig.11: Estructura cristalina de la calcita.
+
