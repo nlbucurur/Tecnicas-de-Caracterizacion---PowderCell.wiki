@@ -52,5 +52,21 @@ De esta manera, obtenemos la estructura cristalina de la cerusita. Cabe aclarar 
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/estructucerusita.png" alt="drawing" width="800"/>
 </p>
-Fig.4: Estructura cristalina de la Cerusita.
+Fig.5: Estructura cristalina de la Cerusita.
+
+## difractograma de rayos X de la Cerusita con un anticátodo de cobre 
+
+Ahora, nos enfocamos a visualizar el diagrama de difracción de este mineral debida a un haz de rayos X con longitud de onda dada por un anticátodo de Cu. Para esto ejecutamos Diffraction -> Diffraction ON, y después ejecutamos Diffraction -> Experiment, enseguida nos aparece la siguiente ventana:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitaCu.png" alt="drawing" width="800"/>
+</p>
+Fig.6: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
+
+Como observamos en la Fig.6, el difractograma mostrado es, por defecto, debido a un anticátodo de cobre. Para poder analizarlo es necesario conocer los ángulos e índices de Miller de los picos de difracción, por lo cual, ejecutamos  Diffraction -> HKL - list. En seguida obtendremos la siguiente ventana:
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitaCuindices.png" alt="drawing" width="800"/>
+</p>
+Fig.6: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
 
