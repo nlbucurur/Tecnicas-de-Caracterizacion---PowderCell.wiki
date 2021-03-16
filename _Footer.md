@@ -1,4 +1,4 @@
-* [[1] _Relación entre la Estructura Cristalina y el Diagrama de Difracción de Rayos X Práctica Guiada_ Febrero 2020.](http://www.ehu.eus/imacris/PIE05/web/directorio.htm)
+* [[1] Relación entre la Estructura Cristalina y el Diagrama de Difracción de Rayos X Práctica Guiada Febrero 2020.](http://www.ehu.eus/imacris/PIE05/web/directorio.htm)
 * [[2] American Mineralogist Crystal Structure Database. Febrero 2020](http://rruff.geo.arizona.edu/AMS/amcsd.php)
 * [[3] Inc. Fundación Wikimedia. Febrero 2020](https://es.wikipedia.org/wiki/Wikipedia:Portada)
 * [[4] Grupo Al_2 Si O_5. Febrero 2020](https://www2.uned.es/cristamine/min_descr/grupos/al2sio5_gr.htm#:~:text=La%20cianita%20es%20tricl%C3%ADnica%20con,los%20Al%20en%20coordinaci%C3%B3n%20octa%C3%A9drica.&text=La%20sillimanita%20tiende%20a%20formarse,de%20zonas%20de%20intensa%20presi%C3%B3n.)
