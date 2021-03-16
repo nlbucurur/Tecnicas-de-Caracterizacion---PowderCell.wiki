@@ -105,3 +105,6 @@ Fig.10: Datos utilizados de la calcita.
 </p>
 Fig.11: Estructura cristalina de la calcita.
 
+## Relación entre la Ankerita y la Calcita
+
+A simple vista, podemos notar que ambos minerales son isomorfos con el mismo factor de multiplicidad (6) y tienen en su molécula el CO. 
