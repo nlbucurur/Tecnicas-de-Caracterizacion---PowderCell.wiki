@@ -3,11 +3,11 @@
 Esta tarea propone distinguir los minerales **cuprita** y **cuarzo** mediante un difractograma de rayos X de una mezcla de estos en la misma proporción, por lo que procederemos a buscar en la base de datos [AMCSD](http://rruff.geo.arizona.edu/AMS/amcsd.php) estos dos minerales por su nombre en inglés _quartz_ y _cuprite_, se halló lo siguiente
 
 <p align="center">
-<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea3/10CuarzoBaseDeDatos.png" alt="drawing" width="600"/>
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea5/01CuarzoBaseDeDatos.png" alt="drawing" width="600"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea3/09CupritaBaseDeDatos.png" alt="drawing" width="600"/>
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea5/02CupritaBaseDeDatos.png" alt="drawing" width="600"/>
 </p>
 
 Al realizar lo archivos de texo que puede leer PowderCell (.cel), como lo mostrado en la [Tarea 3](https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/wiki/Tarea-3), tenemos los archivos [_cuarzo.cel_](https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Archivos/Tarea%205/cuarzo.cel) y [_cuprite.cel_](https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Archivos/Tarea%205/cuprita.cel), los cuales, al abrir en PowderCell _file -> load -> Escoger fichero -> abrir_ arrojan los siguientes esquemas de las esctructuras.
@@ -16,4 +16,16 @@ Al realizar lo archivos de texo que puede leer PowderCell (.cel), como lo mostra
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea5/03Estructura.png" alt="drawing" width="700"/>
 </p>
 
+Obteniendo una combinación de difractogramas, separados por los colores rojo y azul, correspondientes para cuarzo y cupitra, respectivamente.
 
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea5/04DifractogramaSeparado.png" alt="drawing" width="700"/>
+</p>
+
+Sin embargo, en este caso, se tiene un material con la misma proporcion de cuarzo y cuprita, pero no se tienen los difractogramas por separado, mas bien se tiene la suma de ambos difractogramas, simulado de esta forma
+
+<p align="center">
+<img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea5/05DifractogramasUnidos.png" alt="drawing" width="700"/>
+</p>
+
+En este caso, la única forma de saber que picos pertenecen a los minerales 
