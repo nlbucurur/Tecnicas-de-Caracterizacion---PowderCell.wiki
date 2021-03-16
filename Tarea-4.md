@@ -85,3 +85,7 @@ Para poder analizarlo es necesario conocer los ángulos e índices de Miller de 
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea4/cerusitaMoindices.png" alt="drawing" width="800"/>
 </p>
 Fig.9: Ángulos de difracción e índices de Miller para la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Mo.
+
+## Similitudes y diferencias
+
+Es notorio a simple vista, que el pico máximo de difracción para la cerusita está entre los 21 y los 26 grados (teniendo en cuenta que este ángulo es el ángulo de Bragg), además hay una tendencia hacia la izquierda del posicionamiento de los picos de difracción en ambos casos. Sin embargo, la densidad de máximos de difracción es mucho mayor en el caso de la longitud de onda del Molibdeno que en el caso del Cobre, por otra parte, los índices de Miller en cada máximo es diferente: (0,2,1) en el caso del Cu, y (2,1,2) en el caso del Mo. En este último caso, hay un segundo máximo cuya intensidad es del 99.40% cuyos índices de refracción son (2,3,1).
