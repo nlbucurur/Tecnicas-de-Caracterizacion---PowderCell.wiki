@@ -38,20 +38,20 @@ Los resultados de la búsqueda que utilizaremos son los mostrados a continuació
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/busquedaankerita.png" alt="drawing" width="800"/>
 </p>
-Fig.3: Resultado encontrado y utilizado de la Cerusita.
+Fig.3: Resultado encontrado y utilizado de la Ankerita.
 
 Una vez encontrados los minerales que requerimos, debemos ejecutar el programa PowderCell para introducir los datos cristalográficos (para instalar PowderCell y mas información visite [PowderCell](http://www.ehu.eus/imacris/PIE05/web/PowderCell.htm)). Después de abrir PowderCell nos ubicamos en la ventana principal, y ejecutamos File -> New, allí se abrirá una nueva ventana que nos pide ingresar los datos cristalográficos (Fig.4) de los minerales en cuestión, así pues, colocamos los datos requeridos, posteriormente saldrá la representación gráfica de la estructura. 
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/ankeritadatos.png" alt="drawing" width="800"/>
 </p>
-Fig.4: Datos cristalográficos requeridos para la Cerusita.
+Fig.4: Datos cristalográficos requeridos para la Ankerita.
 
-De esta manera, obtenemos la estructura cristalina de la cerusita. Cabe aclarar que el código requerido para la casilla _**Space-Group**_ lo tomamos de la [tabla de grupos espaciales](http://www.ehu.eus/imacris/PIE05/web/TablaGE.htm) y es el más cercano posible al grupo espacial, en este caso es 146.
+De esta manera, obtenemos la estructura cristalina de la ankerita. Cabe aclarar que el código requerido para la casilla _**Space-Group**_ lo tomamos de la [tabla de grupos espaciales](http://www.ehu.eus/imacris/PIE05/web/TablaGE.htm) y es el más cercano posible al grupo espacial, en este caso es 146.
 
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/ankeritaestruct.png" alt="drawing" width="800"/>
 </p>
-Fig.5: Estructura cristalina de la Cerusita.
+Fig.5: Estructura cristalina de la Ankerita.
 
 ## difractograma de rayos X de la Ankerita 
 
@@ -60,7 +60,7 @@ Ahora, nos enfocamos a visualizar el diagrama de difracción de este mineral. Pa
 <p align="center">
 <img src="https://github.com/nlbucurur/Tecnicas-de-Caracterizacion---PowderCell/blob/main/Graficas/Tarea6/ankeritadiagra.png" alt="drawing" width="800"/>
 </p>
-Fig.6: Difractograma de la Cerusita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
+Fig.6: Difractograma de la Ankerita debida haz de rayos X con longitud de onda de un anticátodo de Cu.
 
 Los respectivos ángulos e índices de Miller de los picos de difracción los encontramos al ejecutar Diffraction -> HKL - list. En seguida obtendremos la siguiente ventana:
 
